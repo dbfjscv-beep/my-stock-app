@@ -1448,7 +1448,7 @@
     {
         "symbol": "024940",
         "name": "PN풍년",
-        "sector": "벤처기업부",
+        "sector": "관리종목(소속부없음)",
         "market": "KOSDAQ"
     },
     {
@@ -11612,7 +11612,7 @@
     {
         "symbol": "468760",
         "name": "유진스팩10호",
-        "sector": "SPAC(소속부없음)",
+        "sector": "관리종목(소속부없음)",
         "market": "KOSDAQ"
     },
     {
@@ -20460,14 +20460,14 @@
         "market": "NYSE"
     },
     {
-        "symbol": "RY",
-        "name": "Royal Bank of Canada",
+        "symbol": "IBM",
+        "name": "International Business Machines Corp",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
     {
-        "symbol": "IBM",
-        "name": "International Business Machines Corp",
+        "symbol": "RY",
+        "name": "Royal Bank of Canada",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -20586,12 +20586,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "TD",
-        "name": "The Toronto-Dominion Bank",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "WELL",
         "name": "Welltower Inc.",
         "sector": "미국 기타(NYSE)",
@@ -20600,6 +20594,12 @@
     {
         "symbol": "NEE",
         "name": "NextEra Energy  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "TD",
+        "name": "The Toronto-Dominion Bank",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -20652,12 +20652,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "CRM",
-        "name": "Salesforce  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "T",
         "name": "AT&T Inc.",
         "sector": "미국 기타(NYSE)",
@@ -20666,6 +20660,12 @@
     {
         "symbol": "SONY",
         "name": "Sony Group Corporation ADR",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "CRM",
+        "name": "Salesforce  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -21000,8 +21000,20 @@
         "market": "NYSE"
     },
     {
+        "symbol": "CM",
+        "name": "Canadian Imperial Bank of Commerce",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "PSX",
         "name": "Phillips 66",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "HCA",
+        "name": "HCA Healthcare  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -21014,18 +21026,6 @@
     {
         "symbol": "CNQ",
         "name": "Canadian Natural Resources Ltd",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "CM",
-        "name": "Canadian Imperial Bank of Commerce",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "HCA",
-        "name": "HCA Healthcare  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -21132,12 +21132,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "ELV",
-        "name": "Elevance Health  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "MCO",
         "name": "Moody's Corporation",
         "sector": "미국 기타(NYSE)",
@@ -21146,6 +21140,12 @@
     {
         "symbol": "CP",
         "name": "Canadian Pacific Kansas City Limited",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "ELV",
+        "name": "Elevance Health  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -21372,12 +21372,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "LNG",
-        "name": "Cheniere Energy  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "COR",
         "name": "Cencora  Inc.",
         "sector": "미국 기타(NYSE)",
@@ -21386,6 +21380,12 @@
     {
         "symbol": "TDG",
         "name": "TransDigm Group Incorporated",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "LNG",
+        "name": "Cheniere Energy  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -21468,12 +21468,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "D",
-        "name": "Dominion Energy  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "PBR",
         "name": "Petroleo Brasileiro ADR Reptg 2",
         "sector": "미국 기타(NYSE)",
@@ -21482,6 +21476,12 @@
     {
         "symbol": "AFL",
         "name": "Aflac Incorporated",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "D",
+        "name": "Dominion Energy  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -21546,14 +21546,14 @@
         "market": "NYSE"
     },
     {
-        "symbol": "AME",
-        "name": "AMETEK  Inc.",
+        "symbol": "GRMN",
+        "name": "Garmin Ltd.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
     {
-        "symbol": "GRMN",
-        "name": "Garmin Ltd.",
+        "symbol": "AME",
+        "name": "AMETEK  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -21708,6 +21708,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "NOK",
+        "name": "Nokia Oyj ADR",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "MT",
         "name": "ArcelorMittal SA ADR",
         "sector": "미국 기타(NYSE)",
@@ -21716,30 +21722,6 @@
     {
         "symbol": "TEVA",
         "name": "Teva Pharmaceutical Industries Limited",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "VST",
-        "name": "Vistra Corp.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "F",
-        "name": "Ford Motor Co",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "FITB",
-        "name": "Fifth Third Bancorp",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "NOK",
-        "name": "Nokia Oyj ADR",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -21764,6 +21746,24 @@
     {
         "symbol": "UI",
         "name": "Ubiquiti Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "VST",
+        "name": "Vistra Corp.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "F",
+        "name": "Ford Motor Co",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "FITB",
+        "name": "Fifth Third Bancorp",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -21912,12 +21912,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "KR",
-        "name": "Kroger Co",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "MLM",
         "name": "Martin Marietta Materials  Inc.",
         "sector": "미국 기타(NYSE)",
@@ -21944,6 +21938,12 @@
     {
         "symbol": "CCL",
         "name": "Carnival Corporation Ltd",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "KR",
+        "name": "Kroger Co",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -22206,12 +22206,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "KHC",
-        "name": "The Kraft Heinz Company",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "PBA",
         "name": "Pembina Pipeline Corporation",
         "sector": "미국 기타(NYSE)",
@@ -22248,6 +22242,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "KHC",
+        "name": "The Kraft Heinz Company",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "CPAY",
         "name": "Corpay  Inc.",
         "sector": "미국 기타(NYSE)",
@@ -22260,14 +22260,14 @@
         "market": "NYSE"
     },
     {
-        "symbol": "DG",
-        "name": "Dollar General Corp",
+        "symbol": "ATO",
+        "name": "Atmos Energy Corporation",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
     {
-        "symbol": "ATO",
-        "name": "Atmos Energy Corporation",
+        "symbol": "DG",
+        "name": "Dollar General Corp",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -22446,18 +22446,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "CFG",
-        "name": "Citizens Financial Group Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "BRO",
-        "name": "Brown & Brown Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "WST",
         "name": "West Pharmaceutical Services  Inc.",
         "sector": "미국 기타(NYSE)",
@@ -22478,6 +22466,18 @@
     {
         "symbol": "OMC",
         "name": "Omnicom Group Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "CFG",
+        "name": "Citizens Financial Group Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "BRO",
+        "name": "Brown & Brown Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -22812,12 +22812,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "PR",
-        "name": "Permian Resources Corporation",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "RDDT",
         "name": "Reddit  Inc.",
         "sector": "미국 기타(NYSE)",
@@ -22838,6 +22832,12 @@
     {
         "symbol": "SNA",
         "name": "Snap-On Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "PR",
+        "name": "Permian Resources Corporation",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -22998,12 +22998,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "KIM",
-        "name": "Kimco Realty Corp",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "MAS",
         "name": "Masco Corporation",
         "sector": "미국 기타(NYSE)",
@@ -23012,6 +23006,12 @@
     {
         "symbol": "OVV",
         "name": "Ovintiv Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "KIM",
+        "name": "Kimco Realty Corp",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -23088,8 +23088,20 @@
         "market": "NYSE"
     },
     {
+        "symbol": "IONQ",
+        "name": "IonQ  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "TU",
         "name": "Telus Corporation",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "CRS",
+        "name": "Carpenter Technology Corporation",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -23106,8 +23118,20 @@
         "market": "NYSE"
     },
     {
+        "symbol": "OWL",
+        "name": "Blue Owl Capital Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "CX",
         "name": "Cemex  S.A.B. de C.V. ADR",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "CACI",
+        "name": "CACI International Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -23136,12 +23160,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "EG",
-        "name": "Everest Group  Ltd.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "TME",
         "name": "Tencent Music Entertainment Group ADR",
         "sector": "미국 기타(NYSE)",
@@ -23150,6 +23168,18 @@
     {
         "symbol": "GIB",
         "name": "CGI Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "EG",
+        "name": "Everest Group  Ltd.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "PKX",
+        "name": "POSCO Holdings Inc. ADR",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -23172,42 +23202,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "RCI",
-        "name": "Rogers Communications Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "IONQ",
-        "name": "IonQ  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "CRS",
-        "name": "Carpenter Technology Corporation",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "OWL",
-        "name": "Blue Owl Capital Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "CACI",
-        "name": "CACI International Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "PKX",
-        "name": "POSCO Holdings Inc. ADR",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "CNH",
         "name": "CNH Industrial N.V.",
         "sector": "미국 기타(NYSE)",
@@ -23220,20 +23214,26 @@
         "market": "NYSE"
     },
     {
+        "symbol": "RCI",
+        "name": "Rogers Communications Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "SGI",
         "name": "Somnigroup International Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
     {
-        "symbol": "WY",
-        "name": "Weyerhaeuser Company",
+        "symbol": "NVR",
+        "name": "NVR  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
     {
-        "symbol": "NVR",
-        "name": "NVR  Inc.",
+        "symbol": "WY",
+        "name": "Weyerhaeuser Company",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -23466,20 +23466,26 @@
         "market": "NYSE"
     },
     {
-        "symbol": "DKS",
-        "name": "DICK'S Sporting Goods  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "EHC",
         "name": "Encompass Health Corporation",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
     {
+        "symbol": "KEP",
+        "name": "Korea Electric Power Corporation ADR",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "IVZ",
         "name": "Invesco Ltd",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "FN",
+        "name": "Fabrinet",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -23514,42 +23520,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "AFG",
-        "name": "American Financial Group  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "UNM",
-        "name": "Unum Group",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "AEG",
-        "name": "Aegon Ltd. ADR",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "CRCL",
-        "name": "Circle Internet Group  Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "KEP",
-        "name": "Korea Electric Power Corporation ADR",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "FN",
-        "name": "Fabrinet",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "BJ",
         "name": "BJ's Wholesale Club Holdings  Inc.",
         "sector": "미국 기타(NYSE)",
@@ -23562,6 +23532,18 @@
         "market": "NYSE"
     },
     {
+        "symbol": "AFG",
+        "name": "American Financial Group  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "UNM",
+        "name": "Unum Group",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "PEN",
         "name": "Penumbra  Inc.",
         "sector": "미국 기타(NYSE)",
@@ -23570,6 +23552,12 @@
     {
         "symbol": "QXO",
         "name": "QXO  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "AEG",
+        "name": "Aegon Ltd. ADR",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -23640,6 +23628,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "DKS",
+        "name": "DICK'S Sporting Goods  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "EVR",
         "name": "Evercore Inc.",
         "sector": "미국 기타(NYSE)",
@@ -23706,6 +23700,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "CRCL",
+        "name": "Circle Internet Group  Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "MLI",
         "name": "Mueller Industries  Inc.",
         "sector": "미국 기타(NYSE)",
@@ -23720,6 +23720,12 @@
     {
         "symbol": "IT",
         "name": "Gartner  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "BAH",
+        "name": "Booz Allen Hamilton Holding Corporation",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -23838,6 +23844,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "ALSN",
+        "name": "Allison Transmission Holdings  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "DECK",
         "name": "Deckers Outdoor Corporation",
         "sector": "미국 기타(NYSE)",
@@ -23880,36 +23892,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "EGP",
-        "name": "EastGroup Properties  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "FRO",
-        "name": "Frontline PLC",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "STLA",
-        "name": "Stellantis N.v",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "BAH",
-        "name": "Booz Allen Hamilton Holding Corporation",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "ALSN",
-        "name": "Allison Transmission Holdings  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "CTRE",
         "name": "CareTrust REIT  Inc.",
         "sector": "미국 기타(NYSE)",
@@ -23918,6 +23900,12 @@
     {
         "symbol": "BEP",
         "name": "Brookfield Renewable Partners Non Voting Units",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "EGP",
+        "name": "EastGroup Properties  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -23936,6 +23924,12 @@
     {
         "symbol": "FMS",
         "name": "Fresenius Medical Care AG ADR",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "FRO",
+        "name": "Frontline PLC",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -23960,6 +23954,12 @@
     {
         "symbol": "JAN",
         "name": "Janus Living Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "STLA",
+        "name": "Stellantis N.v",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -24144,14 +24144,14 @@
         "market": "NYSE"
     },
     {
-        "symbol": "ORI",
-        "name": "Old Republic International Corporation",
+        "symbol": "KNTK",
+        "name": "Kinetik Holdings Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
     {
-        "symbol": "KNTK",
-        "name": "Kinetik Holdings Inc.",
+        "symbol": "ORI",
+        "name": "Old Republic International Corporation",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -24234,32 +24234,14 @@
         "market": "NYSE"
     },
     {
-        "symbol": "ATR",
-        "name": "AptarGroup  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "EAT",
-        "name": "Brinker International Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "VOYA",
-        "name": "Voya Financial  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "CIB",
-        "name": "Grupo Cibest SA ADR",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "HMY",
         "name": "Harmony Gold Mining Company Limited ADR",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "ATR",
+        "name": "AptarGroup  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -24272,6 +24254,18 @@
     {
         "symbol": "AOS",
         "name": "A. O. Smith Corporation",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "EAT",
+        "name": "Brinker International Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "VOYA",
+        "name": "Voya Financial  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -24326,6 +24320,12 @@
     {
         "symbol": "JXN",
         "name": "Jackson Financial Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "CIB",
+        "name": "Grupo Cibest SA ADR",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -24498,12 +24498,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "CNM",
-        "name": "Core & Main Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "KT",
         "name": "KT Corporation ADR",
         "sector": "미국 기타(NYSE)",
@@ -24552,6 +24546,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "CNM",
+        "name": "Core & Main Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "VFC",
         "name": "VF Corp",
         "sector": "미국 기타(NYSE)",
@@ -24594,30 +24594,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "AXS",
-        "name": "AXIS Capital Holdings Limited",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "WAL",
-        "name": "Western Alliance Bancorporation",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "YOU",
-        "name": "CLEAR Secure  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "VSXY",
-        "name": "Victoria's Secret & Co.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "MP",
         "name": "MP Materials Corp.",
         "sector": "미국 기타(NYSE)",
@@ -24644,6 +24620,12 @@
     {
         "symbol": "ELF",
         "name": "e.l.f. Beauty  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "AXS",
+        "name": "AXIS Capital Holdings Limited",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -24720,6 +24702,18 @@
         "market": "NYSE"
     },
     {
+        "symbol": "WAL",
+        "name": "Western Alliance Bancorporation",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "YOU",
+        "name": "CLEAR Secure  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "FSS",
         "name": "Federal Signal Corp",
         "sector": "미국 기타(NYSE)",
@@ -24786,14 +24780,14 @@
         "market": "NYSE"
     },
     {
-        "symbol": "MOS",
-        "name": "Mosaic Co",
+        "symbol": "IBP",
+        "name": "Installed Building Products  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
     {
-        "symbol": "IBP",
-        "name": "Installed Building Products  Inc.",
+        "symbol": "MOS",
+        "name": "Mosaic Co",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -24812,12 +24806,6 @@
     {
         "symbol": "ARE",
         "name": "Alexandria Real Estate Equities  Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "TAP",
-        "name": "Molson Coors Beverage Company Class B",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -24854,6 +24842,12 @@
     {
         "symbol": "GXO",
         "name": "GXO Logistics  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "TAP",
+        "name": "Molson Coors Beverage Company Class B",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -24930,62 +24924,26 @@
         "market": "NYSE"
     },
     {
-        "symbol": "SWX",
-        "name": "Southwest Gas Holdings  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "JBTM",
-        "name": "JBT Marel Corporation",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "NOV",
-        "name": "NOV Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "OMF",
-        "name": "OneMain Holdings  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "FAF",
-        "name": "First American Financial Corp",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "NE",
-        "name": "Noble Corporation PLC",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "HESM",
-        "name": "Hess Midstream LP",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "ANDG",
-        "name": "Andersen Group Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "BLDR",
         "name": "Builders FirstSource  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
     {
+        "symbol": "SWX",
+        "name": "Southwest Gas Holdings  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "BEPC",
         "name": "Brhc Holdings Ltd",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "JBTM",
+        "name": "JBT Marel Corporation",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -25008,6 +24966,18 @@
         "market": "NYSE"
     },
     {
+        "symbol": "NOV",
+        "name": "NOV Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "OMF",
+        "name": "OneMain Holdings  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "WEX",
         "name": "WEX Inc.",
         "sector": "미국 기타(NYSE)",
@@ -25016,6 +24986,18 @@
     {
         "symbol": "EPRT",
         "name": "Essential Properties Realty Trust  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "FAF",
+        "name": "First American Financial Corp",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "NE",
+        "name": "Noble Corporation PLC",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -25052,6 +25034,18 @@
     {
         "symbol": "NIO",
         "name": "NIO Inc. ADR",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "HESM",
+        "name": "Hess Midstream LP",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "ANDG",
+        "name": "Andersen Group Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -25200,6 +25194,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "SGHC",
+        "name": "Super Group (SGHC) Ltd",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "ST",
         "name": "Sensata Technologies Holding PLC",
         "sector": "미국 기타(NYSE)",
@@ -25260,8 +25260,8 @@
         "market": "NYSE"
     },
     {
-        "symbol": "OUT",
-        "name": "OUTFRONT Media Inc.",
+        "symbol": "ORA",
+        "name": "Ormat Technologies Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -25284,6 +25284,18 @@
         "market": "NYSE"
     },
     {
+        "symbol": "HRB",
+        "name": "H & R Block Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "OUT",
+        "name": "OUTFRONT Media Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "NJR",
         "name": "New Jersey Resources Corp",
         "sector": "미국 기타(NYSE)",
@@ -25292,6 +25304,18 @@
     {
         "symbol": "ACI",
         "name": "Albertsons Companies  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "EXP",
+        "name": "Eagle Materials Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "BIRK",
+        "name": "Birkenstock Holding PLC",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -25326,48 +25350,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "GGB",
-        "name": "Gerdau SA ADR",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "HOMB",
-        "name": "Home BancShares Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "SGHC",
-        "name": "Super Group (SGHC) Ltd",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "ORA",
-        "name": "Ormat Technologies Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "HRB",
-        "name": "H & R Block Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "EXP",
-        "name": "Eagle Materials Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "BIRK",
-        "name": "Birkenstock Holding PLC",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "POR",
         "name": "Portland General Electric Co",
         "sector": "미국 기타(NYSE)",
@@ -25386,8 +25368,26 @@
         "market": "NYSE"
     },
     {
+        "symbol": "GGB",
+        "name": "Gerdau SA ADR",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "CTVA",
         "name": "Corteva  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "VSXY",
+        "name": "Victoria's Secret & Co.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "HOMB",
+        "name": "Home BancShares Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -25620,6 +25620,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "NIQ",
+        "name": "NIQ Global Intelligence PLC",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "AROC",
         "name": "Archrock  Inc.",
         "sector": "미국 기타(NYSE)",
@@ -25646,6 +25652,12 @@
     {
         "symbol": "AUB",
         "name": "Atlantic Union Bankshares Corporation",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "ENS",
+        "name": "EnerSys",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -25698,18 +25710,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "NIQ",
-        "name": "NIQ Global Intelligence PLC",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "ENS",
-        "name": "EnerSys",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "RXO",
         "name": "RXO Inc",
         "sector": "미국 기타(NYSE)",
@@ -25752,14 +25752,14 @@
         "market": "NYSE"
     },
     {
-        "symbol": "GOLF",
-        "name": "Acushnet Holdings Corp",
+        "symbol": "GFF",
+        "name": "Griffon Corporation",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
     {
-        "symbol": "GFF",
-        "name": "Griffon Corporation",
+        "symbol": "GOLF",
+        "name": "Acushnet Holdings Corp",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -25950,12 +25950,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "AGX",
-        "name": "Argan  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "PL",
         "name": "Planet Labs PBC",
         "sector": "미국 기타(NYSE)",
@@ -25970,6 +25964,12 @@
     {
         "symbol": "BBU",
         "name": "Brookfield Business Partners Units",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "AGX",
+        "name": "Argan  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -26016,8 +26016,20 @@
         "market": "NYSE"
     },
     {
+        "symbol": "ALK",
+        "name": "Alaska Air Group Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "PLNT",
         "name": "Planet Fitness  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "AVNT",
+        "name": "Avient Corp",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -26046,30 +26058,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "UCB",
-        "name": "United Community Banks Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "QTWO",
-        "name": "Q2 Holdings Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "ALK",
-        "name": "Alaska Air Group Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "AVNT",
-        "name": "Avient Corp",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "MC",
         "name": "Moelis & Company",
         "sector": "미국 기타(NYSE)",
@@ -26094,6 +26082,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "UCB",
+        "name": "United Community Banks Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "OTF",
         "name": "Blue Owl Technology Finance Corp",
         "sector": "미국 기타(NYSE)",
@@ -26102,6 +26096,12 @@
     {
         "symbol": "SFBS",
         "name": "ServisFirst Bancshares Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "QTWO",
+        "name": "Q2 Holdings Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -26178,12 +26178,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "CRC",
-        "name": "California Resources Corporation",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "TDW",
         "name": "Tidewater Inc.",
         "sector": "미국 기타(NYSE)",
@@ -26198,6 +26192,12 @@
     {
         "symbol": "MSGE",
         "name": "Madison Square Garden Entertainment Corp",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "CRC",
+        "name": "California Resources Corporation",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -26310,12 +26310,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "BWLP",
-        "name": "BW LPG Ltd",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "ZIM",
         "name": "ZIM Integrated Shipping Services Ltd",
         "sector": "미국 기타(NYSE)",
@@ -26342,6 +26336,12 @@
     {
         "symbol": "WK",
         "name": "Workiva Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "HPE PRC",
+        "name": "Hewlett Packard Enterprise 7 625 Mandatory Convertible Pref Shs Series C",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -26382,8 +26382,20 @@
         "market": "NYSE"
     },
     {
+        "symbol": "ORCL PRD",
+        "name": "Oracle Depositary Shares Rep 1 2000th Prf Series D",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "HP",
         "name": "Helmerich & Payne  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "HIMS",
+        "name": "Hims & Hers Health  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -26400,44 +26412,14 @@
         "market": "NYSE"
     },
     {
-        "symbol": "MANU",
-        "name": "Manchester United PLC",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "DHT",
-        "name": "DHT Holdings  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "PII",
-        "name": "Polaris Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "HPE PRC",
-        "name": "Hewlett Packard Enterprise 7 625 Mandatory Convertible Pref Shs Series C",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "ORCL PRD",
-        "name": "Oracle Depositary Shares Rep 1 2000th Prf Series D",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "HIMS",
-        "name": "Hims & Hers Health  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "HNI",
         "name": "HNI Corporation",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "MANU",
+        "name": "Manchester United PLC",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -26454,6 +26436,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "DHT",
+        "name": "DHT Holdings  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "BBWI",
         "name": "Bath & Body Works  Inc.",
         "sector": "미국 기타(NYSE)",
@@ -26462,6 +26450,12 @@
     {
         "symbol": "CVI",
         "name": "CVR Energy Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "BWLP",
+        "name": "BW LPG Ltd",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -26498,6 +26492,12 @@
     {
         "symbol": "CDP",
         "name": "Copt Defense Properties",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "PII",
+        "name": "Polaris Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -26700,6 +26700,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "MMS",
+        "name": "Maximus  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "CWK",
         "name": "Cushman & Wakefield Ltd",
         "sector": "미국 기타(NYSE)",
@@ -26742,6 +26748,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "EBR.B",
+        "name": "Centrais Eletricas Brasileiras Eletrobras ADR Representing 1 Pref Shs",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "ECO",
         "name": "Okeanis Eco Tankers Corp.",
         "sector": "미국 기타(NYSE)",
@@ -26754,44 +26766,20 @@
         "market": "NYSE"
     },
     {
-        "symbol": "PFSI",
-        "name": "PennyMac Financial Services  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "CBU",
-        "name": "Community Financial System Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "BMA",
-        "name": "Banco Macro SA ADR",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "AGO",
-        "name": "Assured Guaranty Ltd",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "MMS",
-        "name": "Maximus  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "EBR.B",
-        "name": "Centrais Eletricas Brasileiras Eletrobras ADR Representing 1 Pref Shs",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "CWT",
         "name": "Watermark Utilities",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "AAMI",
+        "name": "Acadian Asset Management Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "PFSI",
+        "name": "PennyMac Financial Services  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -26802,8 +26790,8 @@
         "market": "NYSE"
     },
     {
-        "symbol": "AAMI",
-        "name": "Acadian Asset Management Inc.",
+        "symbol": "CBU",
+        "name": "Community Financial System Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -26826,8 +26814,14 @@
         "market": "NYSE"
     },
     {
-        "symbol": "KSS",
-        "name": "Kohl's Corporation",
+        "symbol": "BMA",
+        "name": "Banco Macro SA ADR",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "AGO",
+        "name": "Assured Guaranty Ltd",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -26886,6 +26880,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "KSS",
+        "name": "Kohl's Corporation",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "ADX",
         "name": "Adams Diversified Equity Fund，Inc.",
         "sector": "미국 기타(NYSE)",
@@ -26894,6 +26894,12 @@
     {
         "symbol": "HTGC",
         "name": "Hercules Capital  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "RSI",
+        "name": "Rush Street Interactive  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -27012,12 +27018,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "BNT",
-        "name": "Brookfield Wealth Solutions Ltd.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "CSTM",
         "name": "Constellium SE",
         "sector": "미국 기타(NYSE)",
@@ -27084,6 +27084,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "IMAX",
+        "name": "IMAX Corporation",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "BTE",
         "name": "Baytex Energy Corp.",
         "sector": "미국 기타(NYSE)",
@@ -27114,6 +27120,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "LPL",
+        "name": "LG Display Co Ltd ADR",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "DAC",
         "name": "Danaos Corporation",
         "sector": "미국 기타(NYSE)",
@@ -27126,32 +27138,8 @@
         "market": "NYSE"
     },
     {
-        "symbol": "BLSH",
-        "name": "Bullish",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "CUBI",
-        "name": "Customers Bancorp  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "RSI",
-        "name": "Rush Street Interactive  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "IMAX",
-        "name": "IMAX Corporation",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "LPL",
-        "name": "LG Display Co Ltd ADR",
+        "symbol": "ATEN",
+        "name": "A10 Networks  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -27164,6 +27152,12 @@
     {
         "symbol": "GRND",
         "name": "Grindr Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "BLSH",
+        "name": "Bullish",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -27282,12 +27276,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "ATEN",
-        "name": "A10 Networks  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "MH",
         "name": "McGraw Hill  Inc.",
         "sector": "미국 기타(NYSE)",
@@ -27296,6 +27284,12 @@
     {
         "symbol": "BBT",
         "name": "Beacon Financial Corporation",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "CUBI",
+        "name": "Customers Bancorp  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -27444,6 +27438,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "LBRT",
+        "name": "Liberty Energy Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "PTY",
         "name": "PIMCO Corporate & Income Opportunity Fund",
         "sector": "미국 기타(NYSE)",
@@ -27456,6 +27456,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "TIC",
+        "name": "TIC Solutions Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "LEN B",
         "name": "Lennar Corporation Class B",
         "sector": "미국 기타(NYSE)",
@@ -27464,48 +27470,6 @@
     {
         "symbol": "HCI",
         "name": "Hci Group Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "DCO",
-        "name": "Ducommun Incorporated",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "NVG",
-        "name": "Nuveen AMT-Free Municipal Credit Income Fund",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "BKD",
-        "name": "Brookdale Senior Living Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "BHVN",
-        "name": "Biohaven Ltd.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "XXI",
-        "name": "Twenty One Capital Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "LBRT",
-        "name": "Liberty Energy Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "TIC",
-        "name": "TIC Solutions Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -27528,6 +27492,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "DCO",
+        "name": "Ducommun Incorporated",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "BCC",
         "name": "Boise Cascade Co",
         "sector": "미국 기타(NYSE)",
@@ -27540,8 +27510,20 @@
         "market": "NYSE"
     },
     {
+        "symbol": "NVG",
+        "name": "Nuveen AMT-Free Municipal Credit Income Fund",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "PRGO",
         "name": "Perrigo Company PLC",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "BKD",
+        "name": "Brookdale Senior Living Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -27572,6 +27554,12 @@
     {
         "symbol": "NWN",
         "name": "Northwest Natural Holding Company",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "BHVN",
+        "name": "Biohaven Ltd.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -27650,6 +27638,12 @@
     {
         "symbol": "BGSI",
         "name": "Boyd Group Services Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "XXI",
+        "name": "Twenty One Capital Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -27798,6 +27792,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "BRBR",
+        "name": "BellRing Brands  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "RLJ",
         "name": "RLJ Lodging Trust",
         "sector": "미국 기타(NYSE)",
@@ -27812,6 +27812,18 @@
     {
         "symbol": "WLY",
         "name": "John Wiley & Sons  Inc. Class A",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "OLN",
+        "name": "Olin Corp",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "HLF",
+        "name": "Herbalife Ltd",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -27840,42 +27852,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "RLX",
-        "name": "RLX Technology Inc ADR",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "STUB",
-        "name": "Stubhub Holdings  Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "AKO A",
-        "name": "Embotelladora Andina S.A. ADR Series A",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "BRBR",
-        "name": "BellRing Brands  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "OLN",
-        "name": "Olin Corp",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "HLF",
-        "name": "Herbalife Ltd",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "DRD",
         "name": "DRDGOLD Ltd ADR",
         "sector": "미국 기타(NYSE)",
@@ -27896,6 +27872,12 @@
     {
         "symbol": "GTY",
         "name": "Getty Realty Corp.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "RLX",
+        "name": "RLX Technology Inc ADR",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -27926,6 +27908,12 @@
     {
         "symbol": "GRC",
         "name": "The Gorman-Rupp Company",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "STUB",
+        "name": "Stubhub Holdings  Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -28020,6 +28008,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "AKO A",
+        "name": "Embotelladora Andina S.A. ADR Series A",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "SONN",
         "name": "SOUTHERN 2026 Units Series A",
         "sector": "미국 기타(NYSE)",
@@ -28028,12 +28022,6 @@
     {
         "symbol": "EVTC",
         "name": "Evertec Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "BSTZ",
-        "name": "BlackRock Science and Technology Term Closed End Fund",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -28146,6 +28134,24 @@
         "market": "NYSE"
     },
     {
+        "symbol": "ALG",
+        "name": "Alamo Group Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "BSTZ",
+        "name": "BlackRock Science and Technology Term Closed End Fund",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "EROC",
+        "name": "ERock Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "SOMN",
         "name": "Southern Units",
         "sector": "미국 기타(NYSE)",
@@ -28160,12 +28166,6 @@
     {
         "symbol": "PRKS",
         "name": "United Parks & Resorts Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "BDJ",
-        "name": "BlackRock Enhanced Equity Dividend Trust",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -28196,36 +28196,6 @@
     {
         "symbol": "BBAR",
         "name": "Banco BBVA Argentina SA ADR",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "DCOM",
-        "name": "Dime Community Bancshares  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "SG",
-        "name": "Sweetgreen  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "AI",
-        "name": "C3.ai  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "ALG",
-        "name": "Alamo Group Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "EROC",
-        "name": "ERock Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -28262,6 +28232,12 @@
     {
         "symbol": "SMR",
         "name": "Nuscale Power Corp",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "DCOM",
+        "name": "Dime Community Bancshares  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -28308,12 +28284,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "BST",
-        "name": "BlackRock Science and Technology Trust",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "WSO B",
         "name": "Watsco  Inc. Class B",
         "sector": "미국 기타(NYSE)",
@@ -28334,6 +28304,12 @@
     {
         "symbol": "JPM PRC",
         "name": "JPMORGAN CHASE Depositary SH Repstg 1 400TH Pfd Ser EE",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "SG",
+        "name": "Sweetgreen  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -28446,6 +28422,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "BST",
+        "name": "BlackRock Science and Technology Trust",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "CBL",
         "name": "CBL & Associates Properties  Inc.",
         "sector": "미국 기타(NYSE)",
@@ -28476,8 +28458,20 @@
         "market": "NYSE"
     },
     {
+        "symbol": "BDJ",
+        "name": "BlackRock Enhanced Equity Dividend Trust",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "RYZ",
         "name": "Ryerson Holding Corporation",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "EFOR",
+        "name": "Everforth  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -28548,20 +28542,26 @@
         "market": "NYSE"
     },
     {
-        "symbol": "LOB",
-        "name": "Live Oak Bancshares  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "CXM",
         "name": "Sprinklr  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
     {
+        "symbol": "LOB",
+        "name": "Live Oak Bancshares  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "USPH",
         "name": "US Physical Therapy Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "CCS",
+        "name": "Century Communities Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -28574,18 +28574,6 @@
     {
         "symbol": "NAT",
         "name": "Nordic American Tankers Limited",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "EFOR",
-        "name": "Everforth  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "CCS",
-        "name": "Century Communities Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -28800,12 +28788,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "UVE",
-        "name": "Universal Insurance Holdings Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "AVAL",
         "name": "Grupo Aval Acciones y Valores S.A. ADR",
         "sector": "미국 기타(NYSE)",
@@ -28820,6 +28802,12 @@
     {
         "symbol": "AMRC",
         "name": "Ameresco  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "UVE",
+        "name": "Universal Insurance Holdings Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -28884,6 +28872,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "MPT",
+        "name": "Medical Properties Trust  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "FLNG",
         "name": "FLEX LNG Ltd.",
         "sector": "미국 기타(NYSE)",
@@ -28908,6 +28902,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "RHLD",
+        "name": "Resolute Holdings Management  Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "UMH",
         "name": "UMH Properties Inc",
         "sector": "미국 기타(NYSE)",
@@ -28916,6 +28916,12 @@
     {
         "symbol": "PDS",
         "name": "Precision Drilling Corp(Calgary)",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "BHLB",
+        "name": "Berkshire Hills Bancorp Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -28932,32 +28938,14 @@
         "market": "NYSE"
     },
     {
-        "symbol": "NBR",
-        "name": "Nabors Industries Ltd.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "MPT",
-        "name": "Medical Properties Trust  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "RHLD",
-        "name": "Resolute Holdings Management  Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "BHLB",
-        "name": "Berkshire Hills Bancorp Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "FUN",
         "name": "Six Flags Entertainment Corp",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "NBR",
+        "name": "Nabors Industries Ltd.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -29058,8 +29046,8 @@
         "market": "NYSE"
     },
     {
-        "symbol": "PD",
-        "name": "PagerDuty  Inc.",
+        "symbol": "AI",
+        "name": "C3.ai  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -29072,6 +29060,12 @@
     {
         "symbol": "BAC PRB",
         "name": "Bank Amer Depositary Shares Representing 1/1000 Non Cumulative Pref Shs Series",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "PD",
+        "name": "PagerDuty  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -29232,14 +29226,14 @@
         "market": "NYSE"
     },
     {
-        "symbol": "MYE",
-        "name": "Myers Industries Inc",
+        "symbol": "BAC PRM",
+        "name": "Bank Amer DS Representing 1/1000 Non Cum Pref Shs Series KK",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
     {
-        "symbol": "BAC PRM",
-        "name": "Bank Amer DS Representing 1/1000 Non Cum Pref Shs Series KK",
+        "symbol": "MYE",
+        "name": "Myers Industries Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -29256,8 +29250,20 @@
         "market": "NYSE"
     },
     {
+        "symbol": "UAA",
+        "name": "Under Armour  Inc. Class A",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "YELP",
         "name": "Yelp Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "LNN",
+        "name": "Lindsay Corporation",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -29274,56 +29280,20 @@
         "market": "NYSE"
     },
     {
-        "symbol": "GNK",
-        "name": "Genco Shipping & Trading Limited",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "COF PRI",
-        "name": "Capital One Financial 40 DS Representing Perpetual Pref Shs Series I",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "DLX",
-        "name": "Deluxe Corporation",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "KOS",
-        "name": "Kosmos Energy Ltd.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "UAA",
-        "name": "Under Armour  Inc. Class A",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "LNN",
-        "name": "Lindsay Corporation",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "UTL",
         "name": "Unitil Corp",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
     {
-        "symbol": "DEA",
-        "name": "Easterly Government Properties Inc",
+        "symbol": "GNK",
+        "name": "Genco Shipping & Trading Limited",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
     {
-        "symbol": "CII",
-        "name": "BlackRock Enhanced Large Cap Core Closed End Fund",
+        "symbol": "DEA",
+        "name": "Easterly Government Properties Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -29336,6 +29306,12 @@
     {
         "symbol": "COUR",
         "name": "Coursera  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "COF PRI",
+        "name": "Capital One Financial 40 DS Representing Perpetual Pref Shs Series I",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -29364,12 +29340,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "KFRC",
-        "name": "Kforce Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "EMO",
         "name": "ClearBridge Energy Midstream Opportunity Closed End Fund",
         "sector": "미국 기타(NYSE)",
@@ -29378,6 +29348,12 @@
     {
         "symbol": "SMP",
         "name": "Standard Motor Products Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "KFRC",
+        "name": "Kforce Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -29436,6 +29412,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "DLX",
+        "name": "Deluxe Corporation",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "TYG",
         "name": "Tortoise Energy Infrastructure Closed Fund",
         "sector": "미국 기타(NYSE)",
@@ -29472,14 +29454,14 @@
         "market": "NYSE"
     },
     {
-        "symbol": "FOIL",
-        "name": "Londian Wason New Energy Tech Inc ADR",
+        "symbol": "KOS",
+        "name": "Kosmos Energy Ltd.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
     {
-        "symbol": "FLO",
-        "name": "Flowers Foods Inc",
+        "symbol": "FOIL",
+        "name": "Londian Wason New Energy Tech Inc ADR",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -29492,6 +29474,12 @@
     {
         "symbol": "CMP",
         "name": "Compass Minerals International  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "FLO",
+        "name": "Flowers Foods Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -29586,74 +29574,26 @@
         "market": "NYSE"
     },
     {
-        "symbol": "TUYA",
-        "name": "Tuya Inc. ADR",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "KRO",
-        "name": "Kronos Worldwide  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "USB PRA",
-        "name": "U S Bancorp 100 DS Rep Non Cumulative preference Series A",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "FSSL",
-        "name": "FS Specialty Lending Close End Fund",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "EVC",
-        "name": "Entravision Communications Corp",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "ANGX",
-        "name": "Angel Studios  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "DEC",
-        "name": "Diversified Energy Co",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "SBR",
-        "name": "Sabine Royalty Units",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "INN",
         "name": "Summit Hotel Properties  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
     {
-        "symbol": "SXC",
-        "name": "SunCoke Energy  Inc.",
+        "symbol": "TUYA",
+        "name": "Tuya Inc. ADR",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
     {
-        "symbol": "FET",
-        "name": "Forum Energy Technologies  Inc.",
+        "symbol": "CII",
+        "name": "BlackRock Enhanced Large Cap Core Closed End Fund",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
     {
-        "symbol": "MMI",
-        "name": "Marcus and Millichap  Inc",
+        "symbol": "KRO",
+        "name": "Kronos Worldwide  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -29670,8 +29610,32 @@
         "market": "NYSE"
     },
     {
+        "symbol": "USB PRA",
+        "name": "U S Bancorp 100 DS Rep Non Cumulative preference Series A",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "FSSL",
+        "name": "FS Specialty Lending Close End Fund",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "RNP",
         "name": "Cohen & Steers REIT & Preferred & Income Fund Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "EVC",
+        "name": "Entravision Communications Corp",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "ANGX",
+        "name": "Angel Studios  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -29682,14 +29646,38 @@
         "market": "NYSE"
     },
     {
+        "symbol": "DEC",
+        "name": "Diversified Energy Co",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "IRS",
         "name": "IRSA Inversiones y Representaciones SA ADR",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
     {
+        "symbol": "SBR",
+        "name": "Sabine Royalty Units",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "PLOW",
         "name": "Douglas Dynamics Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "SXC",
+        "name": "SunCoke Energy  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "FET",
+        "name": "Forum Energy Technologies  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -29708,6 +29696,12 @@
     {
         "symbol": "BTZ",
         "name": "BlackRock Credit Allocation Income Trust",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "MMI",
+        "name": "Marcus and Millichap  Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -29928,6 +29922,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "GMRS",
+        "name": "GMR Solutions Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "BAC PRQ",
         "name": "Bank Amer DS Repstg 1 1000Th Non Cum Pref Shs Series QQ",
         "sector": "미국 기타(NYSE)",
@@ -29976,6 +29976,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "HSHP",
+        "name": "Himalaya Shipping Ltd",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "PEO",
         "name": "Adams Natural Resources Fund，Inc.",
         "sector": "미국 기타(NYSE)",
@@ -29996,36 +30002,6 @@
     {
         "symbol": "CYD",
         "name": "China Yuchai International Ltd",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "YEXT",
-        "name": "Yext  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "BW",
-        "name": "Babcock & Wilcox Enterprises  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "PHR",
-        "name": "Phreesia  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "GMRS",
-        "name": "GMR Solutions Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "HSHP",
-        "name": "Himalaya Shipping Ltd",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -30132,6 +30108,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "YEXT",
+        "name": "Yext  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "AZUL",
         "name": "Azul SA ADR",
         "sector": "미국 기타(NYSE)",
@@ -30168,6 +30150,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "BW",
+        "name": "Babcock & Wilcox Enterprises  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "C PRR",
         "name": "Citigroup Dep Shs Repstg 1 1000 Int Sh Non Cum Pfd Ser II",
         "sector": "미국 기타(NYSE)",
@@ -30200,12 +30188,6 @@
     {
         "symbol": "VPG",
         "name": "Vishay Precision Group  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "BUI",
-        "name": "BlackRock Utilities Infrastructure & Power Oppty",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -30288,6 +30270,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "FINV",
+        "name": "FinVolution Group ADR",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "USB PRH",
         "name": "US Depository Shares Repstg 1/1000th Non Cum Perp Pref Shs Series B",
         "sector": "미국 기타(NYSE)",
@@ -30330,8 +30318,20 @@
         "market": "NYSE"
     },
     {
+        "symbol": "YSS",
+        "name": "York Space Systems Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "PMT",
         "name": "PennyMac Mortgage Investment Trust",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "SAFE",
+        "name": "Safehold Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -30342,8 +30342,20 @@
         "market": "NYSE"
     },
     {
+        "symbol": "LU",
+        "name": "Lufax Holding Ltd ADR",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "RA",
         "name": "Brookfield Real Assets Income Closed Fund",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "LAR",
+        "name": "Lithium Argentina AG",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -30360,50 +30372,14 @@
         "market": "NYSE"
     },
     {
-        "symbol": "ASGI",
-        "name": "abrdn Global Infrastructure Income Fund",
+        "symbol": "BUI",
+        "name": "BlackRock Utilities Infrastructure & Power Oppty",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
     {
-        "symbol": "FMC",
-        "name": "FMC Corp",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "FUBO",
-        "name": "FuboTV Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "FINV",
-        "name": "FinVolution Group ADR",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "YSS",
-        "name": "York Space Systems Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "SAFE",
-        "name": "Safehold Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "LU",
-        "name": "Lufax Holding Ltd ADR",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "LAR",
-        "name": "Lithium Argentina AG",
+        "symbol": "PHR",
+        "name": "Phreesia  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -30414,8 +30390,20 @@
         "market": "NYSE"
     },
     {
+        "symbol": "ASGI",
+        "name": "abrdn Global Infrastructure Income Fund",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "SCHW PRD",
         "name": "Charles Schwab DS Representing 1 40 interest 5.95 Non Cum Perpetual Pref Shs",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "FMC",
+        "name": "FMC Corp",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -30468,6 +30456,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "FUBO",
+        "name": "FuboTV Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "IVR",
         "name": "Invesco Mortgage Capital Inc",
         "sector": "미국 기타(NYSE)",
@@ -30500,12 +30494,6 @@
     {
         "symbol": "GDOT",
         "name": "Green Dot Corporation",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "BME",
-        "name": "BlackRock Health Sciences Trust",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -30548,6 +30536,12 @@
     {
         "symbol": "BCSS",
         "name": "Bain Capital GSS Investment Corp",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "BME",
+        "name": "BlackRock Health Sciences Trust",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -30672,12 +30666,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "EQH PRA",
-        "name": "Equitable Hldngs 1000 DRC Representing Pref Shs Series A",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "WFC PRY",
         "name": "Wells Fargo DS Repstg 1000 Int Non Cumulative Perp Series Y Pref shs Class A",
         "sector": "미국 기타(NYSE)",
@@ -30716,6 +30704,12 @@
     {
         "symbol": "PKE",
         "name": "Park Aerospace Corp",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "EQH PRA",
+        "name": "Equitable Hldngs 1000 DRC Representing Pref Shs Series A",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -30972,12 +30966,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "BNY PRK",
-        "name": "Bank New York Mellon Depositary Shs Repstg 1 4000Th Prf Shs Ser K",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "MMU",
         "name": "Western Asset Managed Municipals Fund",
         "sector": "미국 기타(NYSE)",
@@ -30998,6 +30986,12 @@
     {
         "symbol": "BGB",
         "name": "Blackstone Strategic Credit 2027 Term Fund",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "MAGN",
+        "name": "Magnera Corporation",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -31032,8 +31026,20 @@
         "market": "NYSE"
     },
     {
+        "symbol": "KRSP",
+        "name": "Rice Acquisition Corp 3",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "BGY",
         "name": "BlackRock Enhanced International Dividend Closed End Fund",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "BNY PRK",
+        "name": "Bank New York Mellon Depositary Shs Repstg 1 4000Th Prf Shs Ser K",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -31062,56 +31068,14 @@
         "market": "NYSE"
     },
     {
-        "symbol": "EBF",
-        "name": "Ennis Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "FLG PRA",
-        "name": "Flagstar Bank National Association DS Representing 1 40 Noncumulative Perp Pref",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "VGM",
-        "name": "Invesco Trust For Inv Grade Munis",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "OIS",
-        "name": "Oil States International  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "EGY",
-        "name": "VAALCO Energy Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "GOTU",
-        "name": "Gaotu Techedu Inc. ADR",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "MAGN",
-        "name": "Magnera Corporation",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "KRSP",
-        "name": "Rice Acquisition Corp 3",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "XTND",
         "name": "Xtend AI Robotics  Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "EBF",
+        "name": "Ennis Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -31122,8 +31086,20 @@
         "market": "NYSE"
     },
     {
+        "symbol": "FLG PRA",
+        "name": "Flagstar Bank National Association DS Representing 1 40 Noncumulative Perp Pref",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "BALY",
         "name": "Bally's Corporation",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "VGM",
+        "name": "Invesco Trust For Inv Grade Munis",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -31134,8 +31110,20 @@
         "market": "NYSE"
     },
     {
+        "symbol": "OIS",
+        "name": "Oil States International  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "BXC",
         "name": "BlueLinx Holdings Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "EGY",
+        "name": "VAALCO Energy Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -31184,6 +31172,12 @@
     {
         "symbol": "FTHY",
         "name": "First Trust High Yield Opportunities 2027 Term Closed End Fd",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "GOTU",
+        "name": "Gaotu Techedu Inc. ADR",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -31434,30 +31428,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "LAW",
-        "name": "CS Disco  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "CTEV",
-        "name": "Claritev Corp",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "HOV",
-        "name": "Hovnanian Enterprises  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "LVWR",
-        "name": "LiveWire Group  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "BRSP",
         "name": "BrightSpire Capital  Inc.",
         "sector": "미국 기타(NYSE)",
@@ -31530,6 +31500,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "LAW",
+        "name": "CS Disco  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "MEI",
         "name": "Methode Electronics  Inc.",
         "sector": "미국 기타(NYSE)",
@@ -31550,6 +31526,12 @@
     {
         "symbol": "SUPV",
         "name": "Grupo Supervielle S.A. ADR",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "CTEV",
+        "name": "Claritev Corp",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -31590,6 +31572,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "TCI",
+        "name": "Transcontinental Realty Investors Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "COF PRL",
         "name": "Capital One FINL DRC Rep 1 40TH INT Pref Shs Series L",
         "sector": "미국 기타(NYSE)",
@@ -31604,12 +31592,6 @@
     {
         "symbol": "CLB",
         "name": "Core Laboratories Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "TCI",
-        "name": "Transcontinental Realty Investors Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -31658,6 +31640,12 @@
     {
         "symbol": "DFP",
         "name": "Flaherty & Crumrine Dynamic Pfd and Inc Fd",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "HOV",
+        "name": "Hovnanian Enterprises  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -31752,6 +31740,24 @@
         "market": "NYSE"
     },
     {
+        "symbol": "LVWR",
+        "name": "LiveWire Group  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "ECC",
+        "name": "Eagle Point Credit Company Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "CVEO",
+        "name": "Civeo Corp",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "KRSP U",
         "name": "Rice Acquisition Redeemable Units",
         "sector": "미국 기타(NYSE)",
@@ -31800,36 +31806,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "QUAD",
-        "name": "Quad/Graphics Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "FHN PRH",
-        "name": "First Horizon Depositary Sh Repstg 1 4000 Int Sh Non Cum Perp Pfd Stk Ser H",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "CAL",
-        "name": "Caleres Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "ECC",
-        "name": "Eagle Point Credit Company Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "CVEO",
-        "name": "Civeo Corp",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "FRA",
         "name": "BlackRock Floating Rate Income Strategies Fd，Inc.",
         "sector": "미국 기타(NYSE)",
@@ -31838,6 +31814,12 @@
     {
         "symbol": "NL",
         "name": "NLI Holdings Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "QUAD",
+        "name": "Quad/Graphics Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -31886,6 +31868,12 @@
     {
         "symbol": "MS PRL",
         "name": "Morgan Stanley 1000 Depositary Share Representing Pref Shs Series L",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "FHN PRH",
+        "name": "First Horizon Depositary Sh Repstg 1 4000 Int Sh Non Cum Perp Pfd Stk Ser H",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -31970,6 +31958,12 @@
     {
         "symbol": "CRD A",
         "name": "Crawford & Co Class A",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "CAL",
+        "name": "Caleres Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -32076,6 +32070,18 @@
         "market": "NYSE"
     },
     {
+        "symbol": "KNOP",
+        "name": "KNOT Offshore Partners Common Units",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "GCO",
+        "name": "Genesco Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "NAN",
         "name": "Nuveen New York Quality Municipal Income Fund",
         "sector": "미국 기타(NYSE)",
@@ -32124,14 +32130,20 @@
         "market": "NYSE"
     },
     {
-        "symbol": "KNOP",
-        "name": "KNOT Offshore Partners Common Units",
+        "symbol": "TWI",
+        "name": "Titan International Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
     {
         "symbol": "RAC",
         "name": "Rithm Acquisition Corp",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "TDS PRU",
+        "name": "TELEPHONE DATA SYS 1000 DRC Representing 6 625 Cumulative Redeemable Perp Pref",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -32154,6 +32166,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "CLBR U",
+        "name": "Colombier Acquisition III Units",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "SMRT",
         "name": "SmartRent Inc",
         "sector": "미국 기타(NYSE)",
@@ -32162,42 +32180,6 @@
     {
         "symbol": "CFG PRE",
         "name": "Citizens Financial Group DR Representing 1/40th Perpetual Preferred Series E",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "HFRO",
-        "name": "Highland Opportunities and Income Fund",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "BBW",
-        "name": "Build-A-Bear Workshop  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "GCO",
-        "name": "Genesco Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "TWI",
-        "name": "Titan International Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "TDS PRU",
-        "name": "TELEPHONE DATA SYS 1000 DRC Representing 6 625 Cumulative Redeemable Perp Pref",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "CLBR U",
-        "name": "Colombier Acquisition III Units",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -32264,6 +32246,12 @@
     {
         "symbol": "HIX",
         "name": "Western Asset High Income Fund II Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "HFRO",
+        "name": "Highland Opportunities and Income Fund",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -32400,6 +32388,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "NMG",
+        "name": "Nouveau Monde Graphite Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "BRW",
         "name": "Saba Capital Income & Opportunities Fund",
         "sector": "미국 기타(NYSE)",
@@ -32520,6 +32514,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "AFB",
+        "name": "AllianceBernstein National Municipal Income Fund",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "RM",
         "name": "Regional Management Corp",
         "sector": "미국 기타(NYSE)",
@@ -32528,24 +32528,6 @@
     {
         "symbol": "TEI",
         "name": "Templeton Emerging Markets Income Closed Fund",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "EBS",
-        "name": "Emergent BioSolutions Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "NMG",
-        "name": "Nouveau Monde Graphite Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "AFB",
-        "name": "AllianceBernstein National Municipal Income Fund",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -32594,6 +32576,12 @@
     {
         "symbol": "PMO",
         "name": "Franklin Municipal Opportunities Trust",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "EBS",
+        "name": "Emergent BioSolutions Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -32718,6 +32706,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "CHPT",
+        "name": "ChargePoint Holdings Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "KCAC U",
         "name": "Kensington Capital Acquisition VI Units",
         "sector": "미국 기타(NYSE)",
@@ -32768,6 +32762,12 @@
     {
         "symbol": "MCR",
         "name": "MFS Charter Income Trust",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "DLR PRL",
+        "name": "Digital Realty Pref Shs Series L",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -32832,6 +32832,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "NCZ",
+        "name": "Virtus Convertible and Income Fund II",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "COF PRN",
         "name": "Capital One Finl DRC Repstg 1 40Th Prf Shs Series N",
         "sector": "미국 기타(NYSE)",
@@ -32850,14 +32856,32 @@
         "market": "NYSE"
     },
     {
+        "symbol": "MTAL U",
+        "name": "Metals Acquisition II Units",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "ALTG",
         "name": "Alta Equipment Group Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
     {
+        "symbol": "ADCT",
+        "name": "Adc Therapeutics Ltd",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "KREF PRA",
         "name": "KKR Real Estate Finance Trust 6.50% Cumulative Redeem Pref Shs Series A",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "RLTY",
+        "name": "Cohen & Steers Real Estate Opps and Income Fund",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -32874,60 +32898,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "KWY",
-        "name": "Kingsway Corp",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "MSC",
-        "name": "Studio City International Holdings Limited ADR",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "DDD",
-        "name": "3D Systems Corp",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "YSG",
-        "name": "Yatsen Holding Ltd ADR",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "DLR PRL",
-        "name": "Digital Realty Pref Shs Series L",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "NCZ",
-        "name": "Virtus Convertible and Income Fund II",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "MTAL U",
-        "name": "Metals Acquisition II Units",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "ADCT",
-        "name": "Adc Therapeutics Ltd",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "RLTY",
-        "name": "Cohen & Steers Real Estate Opps and Income Fund",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "NUW",
         "name": "Nuveen AMT-Free Municipal Value Fund",
         "sector": "미국 기타(NYSE)",
@@ -32936,6 +32906,12 @@
     {
         "symbol": "HKD",
         "name": "AMTD Digital Inc ADR",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "KWY",
+        "name": "Kingsway Corp",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -32982,6 +32958,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "MSC",
+        "name": "Studio City International Holdings Limited ADR",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "KPET U",
         "name": "KPET Ultra Paceline Units",
         "sector": "미국 기타(NYSE)",
@@ -32990,6 +32972,12 @@
     {
         "symbol": "CIM PRB",
         "name": "Chimera Investment 8 00 Cumulative Redeemable Pref Shs Series B",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "DDD",
+        "name": "3D Systems Corp",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -33030,14 +33018,14 @@
         "market": "NYSE"
     },
     {
-        "symbol": "IRAB",
-        "name": "Iris Acquisition II Corp",
+        "symbol": "CURV",
+        "name": "Torrid Holdings Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
     {
-        "symbol": "CURV",
-        "name": "Torrid Holdings Inc",
+        "symbol": "IRAB",
+        "name": "Iris Acquisition II Corp",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -33050,12 +33038,6 @@
     {
         "symbol": "HPP PRC",
         "name": "Hudson Pacific Properties 4 750 Cumulative Redeemable Pref Shs Series C",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "CHPT",
-        "name": "ChargePoint Holdings Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -33126,6 +33108,18 @@
         "market": "NYSE"
     },
     {
+        "symbol": "YSG",
+        "name": "Yatsen Holding Ltd ADR",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "BBW",
+        "name": "Build-A-Bear Workshop  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "PSA PRI",
         "name": "Public Storage 1000 DS Repstg Ben Int Cum Pfd Series I",
         "sector": "미국 기타(NYSE)",
@@ -33134,6 +33128,12 @@
     {
         "symbol": "MXE",
         "name": "Mexico Equity and Income Closed Fund",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "OPTU",
+        "name": "Optimum Communications Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -33228,44 +33228,14 @@
         "market": "NYSE"
     },
     {
-        "symbol": "PAII U",
-        "name": "Pyrophyte Acquisition II Units",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "ALL PRI",
-        "name": "Allstate 1000 DS Represnting Perp Pref Shs Series I",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "EAF",
-        "name": "GrafTech International Ltd",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "GLAS",
-        "name": "Glass House Brands Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "QSPC",
-        "name": "Inflection Point Acquisition Corp VI",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "OPTU",
-        "name": "Optimum Communications Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "CRD B",
         "name": "Crawford & Co Class B",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "PAII U",
+        "name": "Pyrophyte Acquisition II Units",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -33300,6 +33270,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "ALL PRI",
+        "name": "Allstate 1000 DS Represnting Perp Pref Shs Series I",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "SABA",
         "name": "Saba Capital Income & Opportunities Fund II",
         "sector": "미국 기타(NYSE)",
@@ -33308,6 +33284,12 @@
     {
         "symbol": "MHI",
         "name": "Pioneer Municipal High Income Fund，Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "EAF",
+        "name": "GrafTech International Ltd",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -33426,6 +33408,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "GLAS",
+        "name": "Glass House Brands Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "AHL PRF",
         "name": "Aspen Insurance Holdings Depositary Shs Repstg 1 1000 Int In Sh Of Perpetual",
         "sector": "미국 기타(NYSE)",
@@ -33458,6 +33446,12 @@
     {
         "symbol": "NPWR",
         "name": "NET Power Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "QSPC",
+        "name": "Inflection Point Acquisition Corp VI",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -33522,6 +33516,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "NXDT",
+        "name": "NexPoint Diversified Real Estate Trust",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "IDE",
         "name": "Voya Infrastructure Industrials & Materials Fund",
         "sector": "미국 기타(NYSE)",
@@ -33552,12 +33552,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "EQH PRC",
-        "name": "Equitable Hldgs Drc Series C",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "ABR",
         "name": "Arbor Realty Trust  Inc.",
         "sector": "미국 기타(NYSE)",
@@ -33566,6 +33560,12 @@
     {
         "symbol": "AHL PRE",
         "name": "Aspen Insurance Holdings 1000 DS Representing Perp Pref Shs",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "COOK",
+        "name": "Traeger  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -33600,6 +33600,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "EQH PRC",
+        "name": "Equitable Hldgs Drc Series C",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "FITB PRK",
         "name": "Fifth Third Bancorp 1000 DS Representing Preferred Series K",
         "sector": "미국 기타(NYSE)",
@@ -33608,24 +33614,6 @@
     {
         "symbol": "SCM",
         "name": "Stellus Capital Investment Corp",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "SF PRD",
-        "name": "Stifel Financial 4 50 Dep Shs Rep 1000th Pref Shs Series D",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "NXDT",
-        "name": "NexPoint Diversified Real Estate Trust",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "COOK",
-        "name": "Traeger  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -33644,6 +33632,12 @@
     {
         "symbol": "CIM PRC",
         "name": "Chimera Investment Cumulative Redeemable Pref Shs Series C",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "SF PRD",
+        "name": "Stifel Financial 4 50 Dep Shs Rep 1000th Pref Shs Series D",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -33822,6 +33816,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "SOC",
+        "name": "Sable Offshore Corp.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "CODI PRB",
         "name": "Compass Diversified Holdings 7.875 Fixed Floating Rate Cumulative Pref Shs",
         "sector": "미국 기타(NYSE)",
@@ -33894,12 +33894,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "IVR PRC",
-        "name": "Invesco Mortgage Capital 7 5 Fixd to Floating Cum Redem Pref Shs Series C",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "ETSS U",
         "name": "Energy Transition Special Opportunities Redeemable Units",
         "sector": "미국 기타(NYSE)",
@@ -33908,6 +33902,12 @@
     {
         "symbol": "KIM PRL",
         "name": "Kimco Realty DS Representing 1/1000 5.125% Cum Redm Pref Shs Class L",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "AP",
+        "name": "Ampco-Pittsburgh Corp",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -33938,6 +33938,12 @@
     {
         "symbol": "SNUS PRH",
         "name": "Santander Holdings USA Depositary Shares Representing 1 1000th Non Cumulative",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "IVR PRC",
+        "name": "Invesco Mortgage Capital 7 5 Fixd to Floating Cum Redem Pref Shs Series C",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -33974,18 +33980,6 @@
     {
         "symbol": "ASB PRE",
         "name": "Associated Banc 40 Depositary Shares Representing Pref Shs Series E",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "SOC",
-        "name": "Sable Offshore Corp.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "AP",
-        "name": "Ampco-Pittsburgh Corp",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -34278,12 +34272,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "FF",
-        "name": "FutureFuel Corp",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "VECA",
         "name": "Vernal Capital Acquisition Corp",
         "sector": "미국 기타(NYSE)",
@@ -34292,6 +34280,12 @@
     {
         "symbol": "MED",
         "name": "Medifast Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "FF",
+        "name": "FutureFuel Corp",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -34320,26 +34314,14 @@
         "market": "NYSE"
     },
     {
-        "symbol": "BHR",
-        "name": "Braemar Hotels & Resorts Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "KLC",
-        "name": "KinderCare Learning Companies  Inc.",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "WPAC U",
-        "name": "White Pearl Acquisition Units",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "TWO PRA",
         "name": "Two Harbors Investment 8.125 Cum Red Pref Shs Series A",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "BHR",
+        "name": "Braemar Hotels & Resorts Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -34404,6 +34386,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "KLC",
+        "name": "KinderCare Learning Companies  Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "PHD",
         "name": "Pioneer Floating Rate Fund，Inc.",
         "sector": "미국 기타(NYSE)",
@@ -34424,6 +34412,12 @@
     {
         "symbol": "YCY U",
         "name": "AA Mission Acquisition II Units",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "WPAC U",
+        "name": "White Pearl Acquisition Units",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -34620,12 +34614,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "TAP A",
-        "name": "Molson Coors Beverage Company Class A",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "MCN",
         "name": "XAI Madison Equity Premium Income Closed End Fund",
         "sector": "미국 기타(NYSE)",
@@ -34646,6 +34634,12 @@
     {
         "symbol": "PLUN U",
         "name": "Plutonian Acquisition II Units",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "TAP A",
+        "name": "Molson Coors Beverage Company Class A",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -34682,18 +34676,6 @@
     {
         "symbol": "ADC PRA",
         "name": "Agree Rlty 1000 Dep shs Rep of a 4 250 Cumulative Redeemable Pref Shs Series A",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "BKKT",
-        "name": "Bakkt Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "TLYS",
-        "name": "Tillys Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -34884,6 +34866,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "BKKT",
+        "name": "Bakkt Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "PSA PRO",
         "name": "PUBLIC STORAGE 1000 DEPOSITARY SHS REPSTG PFD BEN INT SER O",
         "sector": "미국 기타(NYSE)",
@@ -34940,6 +34928,12 @@
     {
         "symbol": "CIM PRA",
         "name": "Chimera Investment Pref Shs Series A",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "TLYS",
+        "name": "Tillys Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -35034,6 +35028,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "ANVS",
+        "name": "Annovis Bio Inc",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "TRTN PRA",
         "name": "Triton Intl Red Per Pref Shs Series A",
         "sector": "미국 기타(NYSE)",
@@ -35042,24 +35042,6 @@
     {
         "symbol": "HFRO PRA",
         "name": "Highland Opportunities and Income Fund 5 375 Series A Cumulative Pref Shs",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "JELD",
-        "name": "JELD-WEN Holding Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "DAVA",
-        "name": "Endava PLC ADR",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "ANVS",
-        "name": "Annovis Bio Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -35102,6 +35084,12 @@
     {
         "symbol": "PEB PRE",
         "name": "Pebblebrook Hotel 6.375 Cumulative Redeemable Pref Shs Series E",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "JELD",
+        "name": "JELD-WEN Holding Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -35156,6 +35144,12 @@
     {
         "symbol": "NCZ PRA",
         "name": "Virtus Convertible And Income Fund II 5 50 Cumulative Prf Shs Series A",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "DAVA",
+        "name": "Endava PLC ADR",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -35400,26 +35394,14 @@
         "market": "NYSE"
     },
     {
-        "symbol": "NRT",
-        "name": "North European Oil Royalty Units",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "CMCM",
-        "name": "Cheetah Mobile Inc ADR",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "CANG",
-        "name": "Cango Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "PGZ",
         "name": "Principal Real Estate Income Fund",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "NRT",
+        "name": "North European Oil Royalty Units",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -35438,6 +35420,12 @@
     {
         "symbol": "FHN PR C",
         "name": "First Horizon 400 Depositary Shs Representing Non Cumulative Pref Shs Series C",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "CMCM",
+        "name": "Cheetah Mobile Inc ADR",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -35516,6 +35504,12 @@
     {
         "symbol": "JMM",
         "name": "Nuveen Multi-Market Income Fund",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "CANG",
+        "name": "Cango Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -35772,12 +35766,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "YRD",
-        "name": "Yiren Digital Ltd ADR",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "CHMI PRB",
         "name": "Cherry Hill Mtg Invt Pref Shs Series B",
         "sector": "미국 기타(NYSE)",
@@ -35834,6 +35822,12 @@
     {
         "symbol": "CIF",
         "name": "MFS Intermediate High Income Fund",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "YRD",
+        "name": "Yiren Digital Ltd ADR",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -36120,6 +36114,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "AHT PRH",
+        "name": "Ashford Hospitality 7 5 Cumulative Pref Shs Series H",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "AHT PRD",
         "name": "Ashford Hospitality 8.45% Cumulative Pref Shs Series D",
         "sector": "미국 기타(NYSE)",
@@ -36134,12 +36134,6 @@
     {
         "symbol": "AHT PRF",
         "name": "Ashford Hospitality 7.375 Cumulative Pref Shs Series F",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "AHT PRH",
-        "name": "Ashford Hospitality 7 5 Cumulative Pref Shs Series H",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -36162,20 +36156,8 @@
         "market": "NYSE"
     },
     {
-        "symbol": "NEE PRT",
-        "name": "Nextera Energy Units",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "AOMD",
-        "name": "Angel Oak Mortgage Reit 9 750 Senior Notes Due 2030",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "RCD",
-        "name": "Ready Capital 9.00% Senior Notes due 2029",
+        "symbol": "RWTP",
+        "name": "Redwood Trust 9 125 Senior Notes Due 2030",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -36402,24 +36384,6 @@
         "market": "NYSE"
     },
     {
-        "symbol": "NEE PRU",
-        "name": "Nextera Energy Capital Holdings Junior Subordinated Debentures Series U Due",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "FLG PRU",
-        "name": "Flagstar Bank National Association Prf Shs",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "CIMO",
-        "name": "Chimera Investment 9 250 Senior Notes due 2029",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "MFAO",
         "name": "MFA Financial 9 00 Senior Notes due 2029",
         "sector": "미국 기타(NYSE)",
@@ -36438,6 +36402,24 @@
         "market": "NYSE"
     },
     {
+        "symbol": "AOMD",
+        "name": "Angel Oak Mortgage Reit 9 750 Senior Notes Due 2030",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "JACS RT",
+        "name": "Jackson Acquisition II Rights",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "RCD",
+        "name": "Ready Capital 9.00% Senior Notes due 2029",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "RWTO",
         "name": "Redwood Trust 9 00 Senior Notes Due 2029",
         "sector": "미국 기타(NYSE)",
@@ -36450,8 +36432,38 @@
         "market": "NYSE"
     },
     {
-        "symbol": "JACS RT",
-        "name": "Jackson Acquisition II Rights",
+        "symbol": "CIMO",
+        "name": "Chimera Investment 9 250 Senior Notes due 2029",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "FLG PRU",
+        "name": "Flagstar Bank National Association Prf Shs",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "NEE PRT",
+        "name": "Nextera Energy Units",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "NEE PRU",
+        "name": "Nextera Energy Capital Holdings Junior Subordinated Debentures Series U Due",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "PMTV",
+        "name": "PennyMac Mortgage Investment Trust 9 00 Senior Notes due 2030",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "RIV RT WI",
+        "name": "RiverNorth Opportunities Rights Exp 23rd Sep 2026 When Issued",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -36486,26 +36498,8 @@
         "market": "NYSE"
     },
     {
-        "symbol": "PMTV",
-        "name": "PennyMac Mortgage Investment Trust 9 00 Senior Notes due 2030",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "RWTP",
-        "name": "Redwood Trust 9 125 Senior Notes Due 2030",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "CTRA",
         "name": "Coterra Energy Inc",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "AES",
-        "name": "The AES Corporation",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -36558,20 +36552,14 @@
         "market": "NYSE"
     },
     {
+        "symbol": "GPMT",
+        "name": "Granite Point Mortgage Trust Inc.",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "RIV RT WI",
         "name": "RiverNorth Opportunities Rights Exp 23rd Sep 2026 When Issued",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "RAL WI",
-        "name": "Ralliant Corp",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "EMO RT WI",
-        "name": "ClearBridge Energy Midstream Opportunity Rights When Issued Exp 10th October",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -36594,6 +36582,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "BKT RT WI",
+        "name": "BlackRock Income Rights When Issued Exp 20 Oct 2025",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "BRW RT WI",
         "name": "Saba Capital Income And Opportunities Rights When Issued Expiry 28th October",
         "sector": "미국 기타(NYSE)",
@@ -36606,14 +36600,14 @@
         "market": "NYSE"
     },
     {
-        "symbol": "OPP RT WI",
-        "name": "RiverNorth DoubleLine Strategic Opportunity Fund Rights When Issued Exp 18 Nov",
+        "symbol": "Q WI",
+        "name": "Qnity Electronics Inc",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
     {
-        "symbol": "BKT RT WI",
-        "name": "BlackRock Income Rights When Issued Exp 20 Oct 2025",
+        "symbol": "OPP RT WI",
+        "name": "RiverNorth DoubleLine Strategic Opportunity Fund Rights When Issued Exp 18 Nov",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -36630,14 +36624,8 @@
         "market": "NYSE"
     },
     {
-        "symbol": "AIIA RT",
-        "name": "AI Infrastructure Acquisition Rights Class A",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "Q WI",
-        "name": "Qnity Electronics Inc",
+        "symbol": "RWTQ",
+        "name": "Redwood 9 5 Senior Notes Due 2030",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -36654,20 +36642,20 @@
         "market": "NYSE"
     },
     {
-        "symbol": "TSI RT WI",
-        "name": "TCW Strategic Income Fd Rights Exp 18 March 2026 When Issued",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "RWTQ",
-        "name": "Redwood 9 5 Senior Notes Due 2030",
+        "symbol": "AIIA RT",
+        "name": "AI Infrastructure Acquisition Rights Class A",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
     {
         "symbol": "WPAC RT",
         "name": "White Pearl Acquisition Rights Exp 10 Sep 2030",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "TSI RT WI",
+        "name": "TCW Strategic Income Fd Rights Exp 18 March 2026 When Issued",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -36690,6 +36678,12 @@
         "market": "NYSE"
     },
     {
+        "symbol": "XFLH RT",
+        "name": "XFLH Capital Rights",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "NEE PRW",
         "name": "NextEra Energy Capital Holdings Junior Subordinated Debentures Series Z due",
         "sector": "미국 기타(NYSE)",
@@ -36702,14 +36696,14 @@
         "market": "NYSE"
     },
     {
-        "symbol": "NXG RT WI",
-        "name": "NXG NextGen Infrastructure Income Rights When Issued",
+        "symbol": "NXG RT",
+        "name": "NXG Nextgen Infrastructure Income Rights",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
     {
-        "symbol": "XFLH RT",
-        "name": "XFLH Capital Rights",
+        "symbol": "NXG RT WI",
+        "name": "NXG NextGen Infrastructure Income Rights When Issued",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -36726,14 +36720,8 @@
         "market": "NYSE"
     },
     {
-        "symbol": "QRED RT",
-        "name": "QuasarEdge Acquisition Rights",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "NXG RT",
-        "name": "NXG Nextgen Infrastructure Income Rights",
+        "symbol": "WENC RT",
+        "name": "West Enclave Merger Rights",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -36750,14 +36738,20 @@
         "market": "NYSE"
     },
     {
-        "symbol": "SAGU RT",
-        "name": "Shreya Acquisition Group Rights",
+        "symbol": "QRED RT",
+        "name": "QuasarEdge Acquisition Rights",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
     {
         "symbol": "NVRI WI",
         "name": "Enviri II Corp",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "SAGU RT",
+        "name": "Shreya Acquisition Group Rights",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -36780,8 +36774,8 @@
         "market": "NYSE"
     },
     {
-        "symbol": "WENC RT",
-        "name": "West Enclave Merger Rights",
+        "symbol": "PLUN RT",
+        "name": "Plutonian Acquisition II Rights",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -36798,38 +36792,14 @@
         "market": "NYSE"
     },
     {
-        "symbol": "OTAI RT",
-        "name": "Starlink AI Acquisition Rights",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "DGAC RT",
         "name": "Disciplined Growth Acquisition Rights",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
     {
-        "symbol": "PLUN RT",
-        "name": "Plutonian Acquisition II Rights",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "MSGR WI",
-        "name": "MSGS Spinco  Inc. Class A",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "PNAQ RT",
-        "name": "Pinnacle Acquisition Rights",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "BCAT RTWI",
-        "name": "BlackRock Capital Allocation Term Trust Rights When Issued Expiry 21st October",
+        "symbol": "OTAI RT",
+        "name": "Starlink AI Acquisition Rights",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -36852,20 +36822,32 @@
         "market": "NYSE"
     },
     {
+        "symbol": "NMZ RTWI",
+        "name": "Nuveen Municipal High Income Opportunity Fund Rights Exp 2nd Dec 2026 When",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "ASGI RTWI",
         "name": "Abrdn Global Infrastructure Income FD Rights When Issued Expiry 15th October",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
     {
-        "symbol": "GPMT",
-        "name": "Granite Point Mortgage Trust Inc.",
+        "symbol": "BCAT RTWI",
+        "name": "BlackRock Capital Allocation Term Trust Rights When Issued Expiry 21st October",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
     {
-        "symbol": "SST",
-        "name": "System1  Inc.",
+        "symbol": "PNAQ RT",
+        "name": "Pinnacle Acquisition Rights",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "MSGR WI",
+        "name": "MSGS Spinco  Inc. Class A",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -36884,6 +36866,12 @@
     {
         "symbol": "OPAY",
         "name": "Opay Ltd ADR",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "NTH",
+        "name": "Nth Cycle Holdings  Inc.",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     }
