@@ -36120,32 +36120,8 @@
         "market": "NYSE"
     },
     {
-        "symbol": "AFGB",
-        "name": "American Financial Group 5 875 Subordinated Debentures Exp 2059",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "AFGC",
-        "name": "American Financial Group 5 125 Subordinated Debentures due 2059",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
         "symbol": "AEFC",
         "name": "Aegon Funding Company 5 10 Subordinated Notes due 2049",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "PMTV",
-        "name": "PennyMac Mortgage Investment Trust 9 00 Senior Notes due 2030",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "AFGB",
-        "name": "American Financial Group 5 875 Subordinated Debentures Exp 2059",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -36156,8 +36132,14 @@
         "market": "NYSE"
     },
     {
-        "symbol": "AFGC",
-        "name": "American Financial Group 5 125 Subordinated Debentures due 2059",
+        "symbol": "AFGB",
+        "name": "American Financial Group 5 875 Subordinated Debentures Exp 2059",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "PMTV",
+        "name": "PennyMac Mortgage Investment Trust 9 00 Senior Notes due 2030",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -36168,8 +36150,20 @@
         "market": "NYSE"
     },
     {
-        "symbol": "CCZ",
-        "name": "Comcast Holdings ZONES 2 Exchangeable Subor Debentures Exp 15 Nov 2029",
+        "symbol": "AFGC",
+        "name": "American Financial Group 5 125 Subordinated Debentures due 2059",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "AFGD",
+        "name": "American Financial Group 5 625 Subordinated Debenture",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "AFGB",
+        "name": "American Financial Group 5 875 Subordinated Debentures Exp 2059",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -36180,14 +36174,20 @@
         "market": "NYSE"
     },
     {
-        "symbol": "EAI",
-        "name": "Entergy Arkansas First Mortgage Bonds 4.875 Series Exp 01 Sept 2066",
+        "symbol": "CCZ",
+        "name": "Comcast Holdings ZONES 2 Exchangeable Subor Debentures Exp 15 Nov 2029",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
     {
-        "symbol": "DTW",
-        "name": "Dte Energy Company 5 25 Junior Subordinated Debentures due 2077 Series E",
+        "symbol": "ELC",
+        "name": "Entergy Louisiana Collateral Mortgage Bonds 4.875 Series Exp 01 Sept 2066",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "EAI",
+        "name": "Entergy Arkansas First Mortgage Bonds 4.875 Series Exp 01 Sept 2066",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -36204,26 +36204,14 @@
         "market": "NYSE"
     },
     {
+        "symbol": "DTW",
+        "name": "Dte Energy Company 5 25 Junior Subordinated Debentures due 2077 Series E",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
         "symbol": "EMP",
         "name": "Entergy Mississippi 4.90 First Mortgage Bonds Exp 1 Oct 2066",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "ELC",
-        "name": "Entergy Louisiana Collateral Mortgage Bonds 4.875 Series Exp 01 Sept 2066",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "GJT",
-        "name": "STRATS SM Trust for Allstate Securities Certificates Series 2006-3",
-        "sector": "미국 기타(NYSE)",
-        "market": "NYSE"
-    },
-    {
-        "symbol": "GJR",
-        "name": "STRATS SM Floating Rate Structured Repackaged Asset Backed Gamble Securities",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -36236,6 +36224,18 @@
     {
         "symbol": "GJO",
         "name": "STRATS SM Wal-Mart 4.65 Floating Rate STRATS Certificates Series 2005-4",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "GJT",
+        "name": "STRATS SM Trust for Allstate Securities Certificates Series 2006-3",
+        "sector": "미국 기타(NYSE)",
+        "market": "NYSE"
+    },
+    {
+        "symbol": "GJR",
+        "name": "STRATS SM Floating Rate Structured Repackaged Asset Backed Gamble Securities",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
@@ -36270,14 +36270,14 @@
         "market": "NYSE"
     },
     {
-        "symbol": "DTB",
-        "name": "DTE Energy 4 375 Junior Subordinated Debentures Series G due 2080",
+        "symbol": "AFGE",
+        "name": "American Financial Group 4 500 Subordinated Debentures due 2060",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
     {
-        "symbol": "AFGE",
-        "name": "American Financial Group 4 500 Subordinated Debentures due 2060",
+        "symbol": "DTB",
+        "name": "DTE Energy 4 375 Junior Subordinated Debentures Series G due 2080",
         "sector": "미국 기타(NYSE)",
         "market": "NYSE"
     },
